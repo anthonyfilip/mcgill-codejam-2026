@@ -1,10 +1,11 @@
-# Devpost draft — McGill CodeJam 2026
+# Hackathon write-up — McGill CodeJam 2026
 
-Copy each section into the matching Devpost field. Items marked **TODO** need a decision.
+> Drafted during the hackathon, so the accuracy numbers here are from an earlier version. The
+> [README](../README.md#how-accurate-is-it) has the latest ones.
 
 ---
 
-**Project name:** TODO (working name: Shotgun Tracker)
+**Project name:** getSendy!
 
 **Tagline (≤ 200 chars):**
 > Crack it, drink it, send it 🤙 — a camera-and-mic referee that times a shotgun on its own and puts it on a live leaderboard.
@@ -83,7 +84,7 @@ Everything runs in the browser — no server touches the camera or microphone.
   thresholds.
 - How to split work across branches, merge often, and keep `main` demoable.
 
-## What's next for TODO (project name)
+## What's next for getSendy!
 
 - **Groups:** follow the person who's actually drinking (not just the biggest in frame), and
   split-screen races for two drinkers at once.
@@ -94,18 +95,3 @@ Everything runs in the browser — no server touches the camera or microphone.
 ## Built with
 
 `javascript` `typescript` `react` `vite` `mediapipe` `web-audio-api` `supabase` `postgresql` `html5` `css3`
-
----
-
-### Before submitting (TODO)
-
-- [ ] Final project name + tagline.
-- [ ] Confirm team names/roles (README "Team" section too).
-- [ ] Celsius / sponsor prize: add the track name and one line on how the demo uses Celsius.
-- [ ] Repo **public** (judges can't open a private repo) and link it.
-- [ ] Demo video (≤ 2–3 min): GET SENDY! → crack → drink → 🤙 → results → feed → leaderboard,
-      plus 10 s of the lab's accuracy table.
-- [ ] Screenshots: tracker mid-run with the skeleton, results page, leaderboard, lab scoreboard.
-- [x] Supabase: only the poster can delete their post (`delete_post()` checks their profile
-      secret), and a clip can only be removed once its post is gone. Done in #4.
-- [ ] Re-check the accuracy numbers in the lab right before submitting if thresholds changed.

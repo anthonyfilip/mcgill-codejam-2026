@@ -12,6 +12,14 @@ getSendy! the app** (or Safari → Share → **Add to Home Screen**).
 
 Built in 36 hours at McGill CodeJam 2026 by Anthony Filip and Lana Avdalovic.
 
+> **Status (December 2026):** the shared database is offline, so signing up, the feed and the
+> leaderboards don't work on the hosted site right now. To try it, [run it locally](#run-it-locally):
+> without a database, everything is saved in your own browser.
+
+**Contents:** [What it does](#what-it-does) · [Accuracy](#how-accurate-is-it) ·
+[How it works](#how-it-works) · [Privacy](#security-and-privacy) · [Run it](#run-it-locally) ·
+[Layout](#project-layout) · [Team](#team)
+
 | Results | Faculty leaderboard | Profile |
 |---|---|---|
 | <img src="docs/screenshots/results.png" alt="Results page after a run" width="250" /> | <img src="docs/screenshots/faculty.png" alt="Faculty leaderboard" width="250" /> | <img src="docs/screenshots/profile.png" alt="Profile page" width="250" /> |
@@ -46,6 +54,9 @@ Built in 36 hours at McGill CodeJam 2026 by Anthony Filip and Lana Avdalovic.
 - **Installable app (PWA):** "Add to Home Screen" gives **getSendy!** its own icon and a
   full-screen launch, with no app store.
 - **Delete your account** at any time, which removes your posts, videos, comments and ratings.
+
+**Safety:** getSendy! is for **non-alcoholic drinks** and people 18 or older. The Terms of
+Service in the app cover pacing, caffeine limits and consent to being filmed.
 
 ## How accurate is it?
 
@@ -101,10 +112,11 @@ mic ────► loudness + brightness every 20 ms ──► crack / click sc
 
 ## Run it locally
 
-Requires Node.js 20+.
+Requires Node.js 20.19+ or 22.12+, and a camera and microphone to record a run.
 
 ```
-cd app
+git clone https://github.com/anthonyfilip/mcgill-codejam-2026.git
+cd mcgill-codejam-2026/app
 npm install
 npm run dev
 ```
@@ -143,16 +155,20 @@ app/
   lab.html, src/lab/         detection lab + accuracy scoreboard
   public/                    app icons + manifest (installable app)
 supabase/schema.sql          tables, security rules, functions and storage
-docs/                        status, architecture, Devpost write-up, screenshots
+docs/                        status, architecture, hackathon notes, screenshots
+CLAUDE.md, .claude/          instructions for Claude Code, the AI coding assistant we used
 ```
+
+More detail: [architecture and design decisions](docs/architecture.md) ·
+[current status and known issues](docs/STATUS.md) · [hackathon write-up](docs/DEVPOST.md)
 
 ## Team
 
 - **Anthony Filip:** detection, including camera and mic tracking, the crack and click
   detectors, the shaka detector, the accuracy lab and the Record screen.
-- **Lana Avdalovic:** the first version of the tracker, then the social app, including the feed, results, comments, ratings, profiles
-  and passwords, the leaderboards (individual and faculty), Supabase, the installable app and
-  deploys.
+- **Lana Avdalovic:** the first version of the tracker, then the social app, including the feed,
+  results, comments, ratings, profiles and passwords, the leaderboards (individual and faculty),
+  Supabase, the installable app and deploys.
 
 ## What's next
 

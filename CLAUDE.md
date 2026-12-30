@@ -1,4 +1,4 @@
-# CLAUDE.md — McGill CodeJam 2026
+# CLAUDE.md — getSendy! (McGill CodeJam 2026)
 
 <!--
 Built from human-written guidance, not generated from scratch:
@@ -20,14 +20,13 @@ Rule of thumb: if a line here wouldn't change Claude's behaviour, delete it.
 - **Direction (from Sat 2026-11-21):** mobile-first **PWA** (installable web app), not native —
   keeps the tuned in-browser detection. Design for phones first: portrait, one hand, ≥44 px
   targets, safe-area insets, front/back camera. Must stay fast on a mid-range phone (≥15 fps).
-- **Track / sponsor prize:** Celsius (sponsor) — live demo uses a Celsius can. TODO: confirm prize/track name.
-- **Hackathon:** McGill CodeJam 2026, 36 h. Started Fri 2026-11-20 19:00; submission ~Sun 2026-11-22 07:00
-  (TODO: confirm exact time + Devpost link). Demo > completeness.
+- **Status:** built in 36 h at McGill CodeJam 2026 (Nov 20–22). The hackathon is over; this is now a
+  side project in a **public** repo.
 - **Team / ownership:** Anthony — `app/src/live/` (tracker), `app/src/lab/`, `app/src/detect/`,
   `app/src/audio/`. Lana — `app/src/feed/` (results, feed, profiles, ratings, leaderboard),
   `supabase/`. Ask before editing the other person's area.
 - More context: [docs/architecture.md](docs/architecture.md) · progress: [docs/STATUS.md](docs/STATUS.md) ·
-  plan: [docs/TODO.md](docs/TODO.md)
+  old hackathon plan: [docs/TODO.md](docs/TODO.md)
 
 ## Stack & commands
 Multi-page Vite app in `app/`. Detection runs in the browser (MediaPipe + Web Audio API);

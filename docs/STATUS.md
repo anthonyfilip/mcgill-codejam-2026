@@ -5,6 +5,11 @@ getSendy! is now an ongoing side project. Live: https://getsendy-app.vercel.app 
 `main` deploys). Hackathon-era plan: [TODO.md](TODO.md) (historical).
 
 ## Next up (start here in a new chat)
+0. **The shared database is offline** (found 2026-12-30): the Supabase project's address no longer
+   exists, which usually means it was paused or deleted. Sign-up, feed and leaderboards fail on the
+   hosted site. Before that it was restricted for too much video download (cached egress). Needs the
+   project owner to restore it, or a new project from `supabase/schema.sql`; then remove the status
+   note in the README and cut video downloads (smaller clips, thumbnails instead of videos in grids).
 1. **iPhone: test "Upload a video of your chug" again** after #70 (close every tab first, good
    Wi-Fi). Before #70 an upload sat at "Loading the body tracker…" for minutes on an iPhone (Brave/
    Chrome); never reproduced on the laptop. If it still stalls, the next suspects are the download
@@ -18,8 +23,7 @@ getSendy! is now an ongoing side project. Live: https://getsendy-app.vercel.app 
    torpedo" (posted 6.28 s; the lab rules gave 4.25 s: a 19 dB click at 2.55 s instead of the real
    crack at ~4.4 s). Change `app.js` and `rules.ts`, score on the 18 labelled clips (old + fresh
    analyses) before calling it done.
-4. **Docs still in hackathon mode:** CLAUDE.md ("36 h", submission time, "Only Lana merges into
-   `main`", the Vercel author limit) and TODO.md.
+4. **CLAUDE.md** still says only Lana's merges deploy (no longer true); #73 rewrites that part.
 5. Then the cut list below.
 
 ## Main flow

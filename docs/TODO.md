@@ -1,4 +1,7 @@
-# TODO — Saturday → submission (~Sun 07:00, confirm)
+# Hackathon plan (historical)
+
+> The working checklist from the hackathon weekend, kept as a record. It is no longer updated:
+> see [STATUS.md](STATUS.md) for the current state and next steps.
 
 **State at Sat ~17:45:** §1–§2 built and live; Record screen redesigned (§4, see STATUS "Record
 screen"); PWA basics done by Lana (§3). **Next:** the iPhone test list in STATUS "Next up", then §5.

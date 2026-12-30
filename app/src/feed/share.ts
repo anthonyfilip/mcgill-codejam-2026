@@ -1,7 +1,7 @@
 // Feed add-on for the tracker page. Builds its own UI so the tracker's files stay
 // untouched: sends new visitors to the feed, adds the tabs, moves/renames the Arm button,
 // adds "upload a video", and when a run finishes saves it as a draft and opens the results
-// page. Hook-up: docs/feed-integration.md.
+// page.
 import './share.css'
 import { MAX_CLIP_BYTES } from './posts'
 import { saveDraft } from './store'
