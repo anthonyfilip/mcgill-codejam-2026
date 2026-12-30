@@ -6,15 +6,11 @@
 > clock when the can leaves your mouth, and you flash a 🤙 to confirm. Then post it, let your
 > friends rate it, and climb the individual and **faculty** leaderboards. No stopwatch, no arguing.
 
-**Try it:** **https://getsendy-app.vercel.app**. Open it on a phone, make a profile, then tap
-**Record a chug** and allow the camera and microphone. To install it, go to **Profile →
-getSendy! the app** (or Safari → Share → **Add to Home Screen**).
+> **getSendy! is now offline.** The shared database behind sign-up, the feed and the leaderboards
+> is no longer running. You can still [run the app locally](#run-it-locally), where everything is
+> saved in your own browser.
 
 Built in 36 hours at McGill CodeJam 2026 by Anthony Filip and Lana Avdalovic.
-
-> **Status (December 2026):** the shared database is offline, so signing up, the feed and the
-> leaderboards don't work on the hosted site right now. To try it, [run it locally](#run-it-locally):
-> without a database, everything is saved in your own browser.
 
 **Contents:** [What it does](#what-it-does) · [Accuracy](#how-accurate-is-it) ·
 [How it works](#how-it-works) · [Privacy](#security-and-privacy) · [Run it](#run-it-locally) ·
