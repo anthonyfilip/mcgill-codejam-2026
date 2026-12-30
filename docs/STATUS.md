@@ -5,11 +5,11 @@ getSendy! is now an ongoing side project. Live: https://getsendy-app.vercel.app 
 `main` deploys). Hackathon-era plan: [TODO.md](TODO.md) (historical).
 
 ## Next up (start here in a new chat)
-0. **The shared database is offline** (found 2026-12-30): the Supabase project's address no longer
-   exists, which usually means it was paused or deleted. Sign-up, feed and leaderboards fail on the
-   hosted site. Before that it was restricted for too much video download (cached egress). Needs the
-   project owner to restore it, or a new project from `supabase/schema.sql`; then remove the status
-   note in the README and cut video downloads (smaller clips, thumbnails instead of videos in grids).
+0. **The app is offline** (2026-12-30), and the README says so. The Supabase project's address no
+   longer exists (paused or deleted), after it went over the free plan's 5 GB/month of video
+   downloads (cached egress). To bring it back: the project owner resumes it in the Supabase
+   dashboard, or set up a new project from `supabase/schema.sql`; then restore the README's "Try it"
+   link and cut video downloads (smaller clips, thumbnails instead of videos in grids).
 1. **iPhone: test "Upload a video of your chug" again** after #70 (close every tab first, good
    Wi-Fi). Before #70 an upload sat at "Loading the body tracker…" for minutes on an iPhone (Brave/
    Chrome); never reproduced on the laptop. If it still stalls, the next suspects are the download
